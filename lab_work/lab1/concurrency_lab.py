@@ -3,6 +3,8 @@ import concurrent.futures
 import asyncio
 import time
 
+
+# функция для генерации массивов массивов случайных чисел в заданном диапазоне
 def array_setup(random_range: int, array_length: int, array_count: int) -> list:
     result = []
 
